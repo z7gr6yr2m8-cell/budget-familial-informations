@@ -22,7 +22,7 @@
       <p class="eyebrow">BUDGET FAMILIAL · INFORMATIONS VIE PRIVÉE</p>
       <h1>Politique de confidentialité</h1>
       <p class="legal-meta">Mise à jour : 3 décembre 2026 · Responsable du projet : Martin Quinton</p>
-      <div class="draft-banner"><strong>État actuel.</strong> L’application fonctionne localement. Aucune banque n’est connectée et aucune donnée bancaire n’est importée. La liaison décrite ci-dessous ne sera activée qu’après mise en place et vérification de la conservation locale et de la suppression des données.</div>
+      <div class="draft-banner"><strong>État actuel.</strong> L’application inclut une liaison facultative en lecture seule, mais aucune banque n’est connectée pour le moment. La connexion ne démarre qu’après configuration et action explicite de l’utilisateur, puis autorisation directe auprès de la banque.</div>
 
       <h2>Qui gère cette application ?</h2>
       <p>Budget Familial est une application personnelle utilisée localement sur l’ordinateur de son propriétaire. Pour toute question relative à la vie privée, le contact indiqué pour le projet est <a href="mailto:martinquinton@hotmail.fr">martinquinton@hotmail.fr</a>. Le responsable du traitement indiqué pour ce projet est Martin Quinton.</p>
@@ -32,7 +32,7 @@
 
       <h2>Quelles données sont utilisées ?</h2>
       <p>Dans la version actuelle, les budgets et dépenses saisis manuellement sont enregistrés dans le stockage local du navigateur utilisé sur cet ordinateur.</p>
-      <p>Si la connexion bancaire est activée, l’application demandera, après votre action et l’autorisation donnée auprès de votre banque, l’accès en lecture seule aux soldes et aux opérations des comptes sélectionnés. Les informations nécessaires au flux d’autorisation (établissement, état de consentement et identifiants de session) seront également traitées. La connexion bancaire n’est pas encore active.</p>
+      <p>Après configuration et uniquement à la demande de l’utilisateur, l’application peut demander l’accès en lecture seule aux soldes et aux opérations des comptes sélectionnés. Les informations nécessaires au flux d’autorisation (établissement, état de consentement, code temporaire de retour et identifiants de session) sont également traitées. Les identifiants temporaires de session et les associations de comptes sont conservés en mémoire sur le serveur local et disparaissent à son arrêt ou redémarrage.</p>
 
       <h2>Pourquoi ces données seraient-elles utilisées ?</h2>
       <p>Les données de compte et les opérations seront utilisées uniquement pour présenter les comptes et les dépenses dans le tableau de bord Budget Familial. L’application n’est pas conçue pour effectuer des paiements ou des virements.</p>
@@ -44,22 +44,19 @@
 
       <h2>Où les données sont-elles conservées ?</h2>
       <p>Les budgets et dépenses manuels sont conservés dans le navigateur sur cet appareil jusqu’à l’effacement des données du site ou du navigateur.</p>
-      <p>La règle prévue pour les données bancaires téléchargées est également une conservation sur cet ordinateur jusqu’à leur suppression par l’utilisateur depuis le navigateur. La liaison et la commande de suppression bancaire ne sont pas encore implémentées ; aucune donnée bancaire n’est actuellement stockée. Elles devront être mises en place et vérifiées avant d’activer l’accès bancaire.</p>
+      <p>Après synchronisation manuelle, les soldes et opérations sont enregistrés dans le stockage local du navigateur sur cet ordinateur jusqu’à leur suppression par le bouton « Déconnecter et effacer » ou par l’effacement des données du site dans le navigateur. Les identifiants de session ne sont pas enregistrés dans le navigateur. Un arrêt du serveur efface les identifiants de session locaux mais ne révoque pas forcément le consentement déjà donné à la banque.</p>
 
       <h2>Sécurité et limites de la version locale</h2>
       <p>L’application est conçue pour un usage sur un ordinateur personnel et n’a pas encore de compte utilisateur ni de chiffrement applicatif des données de navigateur. Évitez de l’utiliser sur un ordinateur partagé. La clé privée de l’application Enable Banking est conservée séparément sur cet ordinateur et ne doit jamais être envoyée au navigateur ou à une banque.</p>
 
       <h2>Consentement et suppression</h2>
-      <p>Vous choisissez si et quand vous lancez une liaison bancaire et vous autorisez l’accès depuis le parcours de votre banque. Vous pouvez retirer cette autorisation selon les moyens proposés par votre banque ou Enable Banking. Les données manuelles peuvent être effacées en supprimant le stockage du site dans le navigateur.</p>
+      <p>Vous choisissez si et quand vous lancez une liaison bancaire et vous autorisez l’accès depuis le parcours de votre banque. Le bouton « Déconnecter et effacer » efface les données bancaires stockées dans le navigateur et demande à Enable Banking de fermer les sessions encore accessibles. Si le serveur a redémarré ou si cette demande échoue, retirez également l’autorisation dans les réglages de votre banque ou auprès d’Enable Banking. Les données manuelles peuvent être effacées en supprimant le stockage du site dans le navigateur.</p>
 
       <h2>Demandes et réclamation</h2>
       <p>Pour toute question ou demande relative aux données traitées par Budget Familial, contactez Martin Quinton à <a href="mailto:martinquinton@hotmail.fr">martinquinton@hotmail.fr</a>. Si la réglementation sur la protection des données s’applique au traitement concerné, vous pouvez demander l’accès, la rectification, l’effacement ou la limitation des données, vous opposer au traitement ou exercer votre droit à la portabilité lorsque celui-ci s’applique. Vous pouvez également adresser une réclamation à la <a href="https://www.cnil.fr/fr/adresser-une-plainte" target="_blank" rel="noopener noreferrer">CNIL</a>. Pour les traitements réalisés directement par votre banque, Enable Banking ou GitHub, consultez les contacts de leurs notices respectives.</p>
 
-      <h2>Conditions avant activation de la liaison bancaire</h2>
-      <ul>
-        <li>Implémenter et vérifier la conservation locale et la suppression des données bancaires avant toute connexion réelle.</li>
-        <li>Valider la portée des données demandées, la sécurité locale et l’accessibilité de cette page pour Enable Banking.</li>
-      </ul>
+      <h2>Limites</h2>
+      <p>La liaison ne peut être utilisée qu’après inscription et configuration Production acceptées par Enable Banking. La disponibilité des établissements varie. Les données restent dans le navigateur en clair et l’application n’a pas de compte utilisateur ni de chiffrement applicatif; utilisez-la uniquement sur un ordinateur personnel protégé. Ces informations décrivent le fonctionnement prévu et ne constituent pas une certification juridique de conformité au RGPD.</p>
     </main>
   </body>
 </html>
