@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Confidentialité — Budget Familial</title>
+    <link rel="stylesheet" href="./legal.css">
+    <style>
+      .legal-page { width: min(840px, calc(100% - 32px)); margin: 48px auto; padding: 38px 42px; border: 1px solid #e3e9e4; border-radius: 20px; background: #fff; box-shadow: 0 12px 36px rgba(27,55,39,.06); }
+      .legal-page h1 { margin: 8px 0 12px; font-size: 30px; }
+      .legal-page h2 { margin: 30px 0 10px; font-size: 17px; }
+      .legal-page p, .legal-page li { color: #435248; font-size: 15px; line-height: 1.75; }
+      .legal-page .legal-meta { color: #64736a; font-size: 12px; }
+      .draft-banner { margin: 22px 0; padding: 14px 16px; border: 1px solid #eed39b; border-radius: 12px; color: #624c20; background: #fff8e9; font-size: 13px; line-height: 1.6; }
+      .legal-back { display: inline-flex; margin-bottom: 20px; color: #2e7658; font-size: 13px; font-weight: 700; }
+      @media (max-width: 600px) { .legal-page { margin: 18px auto; padding: 26px 20px; border-radius: 15px; } .legal-page h1 { font-size: 24px; } .legal-page p, .legal-page li { font-size: 14px; } }
+    </style>
+  </head>
+  <body>
+    <main class="legal-page">
+      <a class="legal-back" href="./index.html">← Retour à Budget Familial</a>
+      <p class="eyebrow">BUDGET FAMILIAL · INFORMATIONS VIE PRIVÉE</p>
+      <h1>Politique de confidentialité</h1>
+      <p class="legal-meta">Mise à jour : 3 décembre 2026 · Responsable du projet : Martin Quinton</p>
+      <div class="draft-banner"><strong>État actuel.</strong> L’application fonctionne localement. Aucune banque n’est connectée et aucune donnée bancaire n’est importée. La liaison décrite ci-dessous ne sera activée qu’après mise en place et vérification de la conservation locale et de la suppression des données.</div>
+
+      <h2>Qui gère cette application ?</h2>
+      <p>Budget Familial est une application personnelle utilisée localement sur l’ordinateur de son propriétaire. Pour toute question relative à la vie privée, le contact indiqué pour le projet est <a href="mailto:martinquinton@hotmail.fr">martinquinton@hotmail.fr</a>. Le responsable du traitement indiqué pour ce projet est Martin Quinton.</p>
+
+      <h2>Usage privé et portée du RGPD</h2>
+      <p>L’application est prévue pour un usage privé et domestique par Martin Quinton, pour le suivi du budget de son foyer et de ses propres comptes, sans mise à disposition commerciale ni accès aux comptes de tiers. La CNIL indique que certains traitements effectués par une personne physique pour ses seules activités personnelles ou domestiques peuvent relever de l’exception prévue par le RGPD ; cela dépend des conditions réelles d’utilisation. Si l’application est partagée avec d’autres personnes, utilisée pour des comptes de tiers ou proposée à des clients, son cadre juridique devra être réévalué avant cet usage. Cette page ne constitue pas une certification juridique.</p>
+
+      <h2>Quelles données sont utilisées ?</h2>
+      <p>Dans la version actuelle, les budgets et dépenses saisis manuellement sont enregistrés dans le stockage local du navigateur utilisé sur cet ordinateur.</p>
+      <p>Si la connexion bancaire est activée, l’application demandera, après votre action et l’autorisation donnée auprès de votre banque, l’accès en lecture seule aux soldes et aux opérations des comptes sélectionnés. Les informations nécessaires au flux d’autorisation (établissement, état de consentement et identifiants de session) seront également traitées. La connexion bancaire n’est pas encore active.</p>
+
+      <h2>Pourquoi ces données seraient-elles utilisées ?</h2>
+      <p>Les données de compte et les opérations seront utilisées uniquement pour présenter les comptes et les dépenses dans le tableau de bord Budget Familial. L’application n’est pas conçue pour effectuer des paiements ou des virements.</p>
+
+      <h2>Qui reçoit les données ?</h2>
+      <p>Lors d’une liaison bancaire, Enable Banking transmettra à l’application les données du compte après votre autorisation et l’authentification forte auprès de votre banque. Budget Familial ne vous demandera pas de saisir vos identifiants bancaires dans son interface ; l’autorisation sera effectuée dans le parcours sécurisé de la banque ou du prestataire.</p>
+      <p>Le serveur Budget Familial est prévu pour écouter uniquement sur l’ordinateur local à l’adresse 127.0.0.1. Aucune sauvegarde distante ou analytique tierce n’est configurée dans la version actuelle.</p>
+      <p>Enable Banking décrit ses propres traitements, destinataires et durées dans sa <a href="https://auth.enablebanking.com/privacy" target="_blank" rel="noopener noreferrer">notice de confidentialité</a>. Les données de compte n’y sont conservées que le temps de conversion (60 secondes maximum selon cette notice), tandis que les données de session peuvent être conservées jusqu’à 180 jours. Les pages publiques de confidentialité et de conditions du projet seront hébergées par GitHub Pages ; GitHub peut traiter des données techniques de visite selon sa <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">notice de confidentialité</a>. Aucune donnée bancaire ne sera déposée dans GitHub.</p>
+
+      <h2>Où les données sont-elles conservées ?</h2>
+      <p>Les budgets et dépenses manuels sont conservés dans le navigateur sur cet appareil jusqu’à l’effacement des données du site ou du navigateur.</p>
+      <p>La règle prévue pour les données bancaires téléchargées est également une conservation sur cet ordinateur jusqu’à leur suppression par l’utilisateur depuis le navigateur. La liaison et la commande de suppression bancaire ne sont pas encore implémentées ; aucune donnée bancaire n’est actuellement stockée. Elles devront être mises en place et vérifiées avant d’activer l’accès bancaire.</p>
+
+      <h2>Sécurité et limites de la version locale</h2>
+      <p>L’application est conçue pour un usage sur un ordinateur personnel et n’a pas encore de compte utilisateur ni de chiffrement applicatif des données de navigateur. Évitez de l’utiliser sur un ordinateur partagé. La clé privée de l’application Enable Banking est conservée séparément sur cet ordinateur et ne doit jamais être envoyée au navigateur ou à une banque.</p>
+
+      <h2>Consentement et suppression</h2>
+      <p>Vous choisissez si et quand vous lancez une liaison bancaire et vous autorisez l’accès depuis le parcours de votre banque. Vous pouvez retirer cette autorisation selon les moyens proposés par votre banque ou Enable Banking. Les données manuelles peuvent être effacées en supprimant le stockage du site dans le navigateur.</p>
+
+      <h2>Demandes et réclamation</h2>
+      <p>Pour toute question ou demande relative aux données traitées par Budget Familial, contactez Martin Quinton à <a href="mailto:martinquinton@hotmail.fr">martinquinton@hotmail.fr</a>. Si la réglementation sur la protection des données s’applique au traitement concerné, vous pouvez demander l’accès, la rectification, l’effacement ou la limitation des données, vous opposer au traitement ou exercer votre droit à la portabilité lorsque celui-ci s’applique. Vous pouvez également adresser une réclamation à la <a href="https://www.cnil.fr/fr/adresser-une-plainte" target="_blank" rel="noopener noreferrer">CNIL</a>. Pour les traitements réalisés directement par votre banque, Enable Banking ou GitHub, consultez les contacts de leurs notices respectives.</p>
+
+      <h2>Conditions avant activation de la liaison bancaire</h2>
+      <ul>
+        <li>Implémenter et vérifier la conservation locale et la suppression des données bancaires avant toute connexion réelle.</li>
+        <li>Valider la portée des données demandées, la sécurité locale et l’accessibilité de cette page pour Enable Banking.</li>
+      </ul>
+    </main>
+  </body>
+</html>
